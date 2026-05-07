@@ -125,3 +125,14 @@ recon_example_com_20250310_143022/
 ## Legal
 
 This tool is intended for **bug bounty hunting and authorized penetration testing only.** The author takes no responsibility for misuse.
+
+
+---
+
+### 📢 Stay Updated
+Join our WhatsApp channel for daily cyber updates, vulnerability write-ups, and security news!
+
+👉 **[Join Our WhatsApp Channel](https://whatsapp.com/channel/0029Vb5n1UC7oQhYnrlUBD26)**
+
+---
+*Maintained by **Muhammad Rehan Afzal** | Founder, TeamCyberOps*
